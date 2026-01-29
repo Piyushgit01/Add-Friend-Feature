@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Friend</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="fav.jpg" type="image/x-icon">
+</head>
+
+<body>
+    <div class="container">
+        <img src="neha.jpg" alt="">
+        <h2>Naha Sharma</h2>
+        <h3>NO-FRIEND</h3>
+        <button>Follow</button>
+    </div>
+</body>
+<script>
+    const button = document.querySelector("button");
+    const h3 = document.querySelector("h3");
+    let flag = 0;
+    button.addEventListener("click", () => {
+        if (flag == 0) {
+            h3.innerHTML = "FRIENDS"
+            h3.style.color = "green"
+            button.innerHTML = "Following"
+            flag = 1;
+        }
+        else{
+            h3.innerHTML = "NO-FRIEND"
+            h3.style.color = "black"
+            button.innerHTML = "Follow" 
+            flag = 0;
+        }
+    })
+</script>
+
+</html>
